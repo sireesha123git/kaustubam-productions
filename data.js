@@ -12,7 +12,8 @@ const SHORTS  = CHANNEL + "/shorts";
 const SOCIAL = {
   youtube:   CHANNEL,
   linkedin:  "https://www.linkedin.com/company/kaustubamproductions/",
-  instagram:"https://www.instagram.com/kaustubamproductions/"
+  instagram:"https://www.instagram.com/kaustubamproductions/",
+  facebook:  "https://www.facebook.com/kaustubamproductions"
 };
 
 const SITE = {
